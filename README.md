@@ -69,4 +69,4 @@ VALUES ('Alejandro', 'García López', 'agarcia@email.com', 'hash1', '1990-05-12
 
 ## Diagrama ER
 
-El diagrama completo se encuentra en `docs/diagrama_er.png`, dividido en 8 bloques temáticos para que sea más facil su lectura.
+El diagrama completo se encuentra en `docs/diagrama_er.png`, dividido en 8 bloques para que sea más facil su lectura.
